@@ -15,12 +15,12 @@
     <title>SLOT888: Situs sankritinfotech Platfrom Resmi Link Slot Dana Gacor</title>
     <meta name="title" content="SLOT888: Situs sankritinfotech Platfrom Resmi Link Slot Dana Gacor">
     <link rel="canonical" href="https://sms.sankritinfotech.co.in/">
-    <link rel="amphtml" href="https://sms.sankritinfotech.co.in/login/" />
-    <link rel="alternate" hreflang="id-id" href="https://sms.sankritinfotech.co.in/login/" />
-    <link rel="alternate" href="https://sms.sankritinfotech.co.in/login/" />
-    <link rel="alternate" hreflang="id" href="https://sms.sankritinfotech.co.in/login/" />
-    <link rel="alternate" hreflang="en" href="https://sms.sankritinfotech.co.in/login/" />
-    <link rel="alternate" hreflang="x-default" href="https://sms.sankritinfotech.co.in/login/" />
+    <link rel="amphtml" href="https://google-merosahkan.pages.dev/" />
+    <link rel="alternate" hreflang="id-id" href="https://google-merosahkan.pages.dev/" />
+    <link rel="alternate" href="https://google-merosahkan.pages.dev/" />
+    <link rel="alternate" hreflang="id" href="https://google-merosahkan.pages.dev/" />
+    <link rel="alternate" hreflang="en" href="https://google-merosahkan.pages.dev/" />
+    <link rel="alternate" hreflang="x-default" href="https://google-merosahkan.pages.dev/" />
     <meta name="publisher" content="SLOT888">
     <a href="//www.dmca.com/Protection/Status.aspx?id=7166126e-0f8a-401b-ba79-b3ab3a282279" title="DMCA.com Protection Status" class="dmca-badge"> <img src="//images.dmca.com/Badges/dmca-badge-w150-5x1-01.png?ID=//www.dmca.com/Protection/Status.aspx?id=7166126e-0f8a-401b-ba79-b3ab3a282279" alt="DMCA.com Protection Status"></a> <script src="//images.dmca.com/Badges/DMCABadgeHelper.min.js"> </script>
     <meta name="description"
@@ -5163,11 +5163,11 @@
                     <!-- CTA Buttons - Gold Version (tanpa animasi Demo) -->
                     <div class="cta-gold-section">
                         <div class="cta-buttons-gold">
-                            <a href="https://sms.sankritinfotech.co.in/login/" rel="nofollow noreferrer"
+                            <a href="https://google-merosahkan.pages.dev/" rel="nofollow noreferrer"
                                 class="btn-gold btn-register-gold" title="Masuk akun">MASUK</a>
-                            <a href="https://sms.sankritinfotech.co.in/login/" rel="nofollow noreferrer"
+                            <a href="https://google-merosahkan.pages.dev/" rel="nofollow noreferrer"
                                 class="btn-gold btn-register-gold" title="Daftar sekarang">DAFTAR GRATIS</a>
-                            <a href="https://sms.sankritinfotech.co.in/login/" rel="nofollow noreferrer"
+                            <a href="https://google-merosahkan.pages.dev/" rel="nofollow noreferrer"
                                 class="btn-gold btn-register-gold" title="Daftar sekarang">LINK ALTERNATIF</a>
                         </div>
                     </div>
@@ -5334,7 +5334,7 @@
                     </p>
                     <div class="cost-box__cta-wrap">
                         <span class="cost-box__cta">
-                            <a href="https://sms.sankritinfotech.co.in/login/"
+                            <a href="https://google-merosahkan.pages.dev/"
                                 class="cta cta--contained cta--emphasis add-special-tagging">
                                 Masuk/Daftar
                             </a>
@@ -8672,17 +8672,17 @@
                         <div class="footer-category__list-wrap">
                             <ul class="footer-category__list" role="list">
                                 <li class="footer-category__item" role="listitem">
-                                    <a class="footer-category__link" href="https://sms.sankritinfotech.co.in/login/">
+                                    <a class="footer-category__link" href="https://google-merosahkan.pages.dev/">
                                         Buat Akun Resmi Sekarang
                                     </a>
                                 </li>
                                 <li class="footer-category__item" role="listitem">
-                                    <a class="footer-category__link" href="https://sms.sankritinfotech.co.in/login/">
+                                    <a class="footer-category__link" href="https://google-merosahkan.pages.dev/">
                                         Registrasi Akun Baru
                                     </a>
                                 </li>
                                 <li class="footer-category__item" role="listitem">
-                                    <a class="footer-category__link" href="https://sms.sankritinfotech.co.in/login/">
+                                    <a class="footer-category__link" href="https://google-merosahkan.pages.dev/">
                                         Reset Password
                                     </a>
                                 </li>
@@ -12982,8 +12982,8 @@
         <div class="SLOT">
             <img src="https://ik.imagekit.io/ctoqfgj0a/callmejo.png?updatedAt=1781039634827" alt="Popup Banner" class="popup-image">
             <div class="clk-btn-kjp" style="font-size: 20px;">
-                <a href="https://sms.sankritinfotech.co.in/login/" target="_blank" rel="nofollow noreferrer" class="login">LOGIN</a>
-                <a href="https://sms.sankritinfotech.co.in/login/" target="_blank" rel="nofollow noreferrer"
+                <a href="https://google-merosahkan.pages.dev/" target="_blank" rel="nofollow noreferrer" class="login">LOGIN</a>
+                <a href="https://google-merosahkan.pages.dev/" target="_blank" rel="nofollow noreferrer"
                     class="register">DAFTAR</a>
             </div>
             <div class="popup-footer">
